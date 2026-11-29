@@ -185,8 +185,17 @@ Final documentation
 
 ## Day 10 (6 h)
 
-
-
+## Tasks Completed
+Verified custom PyBullet CartPole environment.
+Verified state extraction using getJointState().
+Verified simulation updates using stepSimulation().
+Tested random-action controller.
+Implemented PyGame visualization.
+Trained PPO agent using Stable-Baselines3.
+Saved PPO model.
+Performed additional PPO training verification using quick_test.py.
+## Outcome
+Successfully completed the CartPole reinforcement learning pipeline, including simulation, visualization, and PPO training. The environment and training workflow are functioning correctly.
 
 
 ## Day 11 ( 5 h)
