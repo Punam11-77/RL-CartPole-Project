@@ -147,7 +147,7 @@ A tested custom CartPole environment with clearly defined observation space, act
 
 <img width="1444" height="626" alt="image" src="https://github.com/user-attachments/assets/94cf380a-fd9f-4078-a304-b75c5a1bb9e9" />
 
-## Day 9 (8 h)
+## Day 9 (6 h)
 # PPO Policy Training
 
 ## Tasks Completed
@@ -183,7 +183,7 @@ Final documentation
 
 
 
-## Day 10 (6 h)
+## Day 10 (5 h)
 
 ## Tasks Completed
 Verified custom PyBullet CartPole environment.
