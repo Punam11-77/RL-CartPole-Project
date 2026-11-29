@@ -151,16 +151,21 @@ A tested custom CartPole environment with clearly defined observation space, act
 # PPO Policy Training
 
 ## Tasks Completed
-Installed Stable-Baselines3 and Gymnasium.
-Integrated the custom CartPole environment with PPO.
-Created a PPO MlpPolicy training script.
-Trained the PPO agent using Stable-Baselines3.
-Monitored rewards and training performance.
-Saved the trained PPO model.
+•Installed Stable-Baselines3 and Gymnasium.
+•Integrated the custom CartPole environment with PPO.
+•Created a PPO MlpPolicy training script.
+•Trained the PPO agent using Stable-Baselines3 for 10,000 timesteps.
+•Monitored rewards and training performance.
+•Saved the trained PPO model.
 
 ## Deliverables
-PPO training script
-Saved PPO model
+•train_ppo.py
+•ppo_cartpole_model.zip
+•PPO training logs
+
+## Outcome
+
+Successfully trained a PPO agent capable of interacting with the CartPole environment.
 
 # Evaluation and Demonstration
 ## Tasks Completed
