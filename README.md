@@ -32,6 +32,7 @@ PPO is commonly used for tasks such as robot control and balancing problems beca
 ...
 
 ### Technologies Used
+
 •Python 3.12
 •Gymnasium
 •Stable-Baselines3
@@ -59,8 +60,6 @@ RL_CartPole_Project/
 │
 └── README.md
 
-...
-
 ## Custom CartPole Environment
 It includes a custom cartpole implementation using PyBullet.
 
@@ -72,8 +71,8 @@ The environment returns:
 •Pole angular velocity
 
 ## Action Space
-•Action 0 → Move Left
-•Action 1 → Move Right
+• Action 0 → Move Left
+• Action 1 → Move Right
 
 ## Reward Function
 •+1 reward for each successful simulation step
