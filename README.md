@@ -44,18 +44,27 @@ PPO is commonly used for tasks such as robot control and balancing problems beca
 ## Structure
 
 RL_CartPole_Project/
+
 │
 ├── docs/
 │   └── daily_log.md
 │
 ├── load_cartpole.py
+
 ├── cartpole_step.py
+
 ├── custom_cartpole_env.py
+
 ├── random_cartpole.py
+
 ├── cartpole_visual.py
+
 ├── train_ppo.py
+
 ├── test_ppo.py
+
 ├── evaluate_ppo.py
+
 ├── test_pybullet.py
 │
 └── README.md
@@ -66,8 +75,11 @@ It includes a custom cartpole implementation using PyBullet.
 ## Observation Space
 The environment returns:
 •Cart position
+
 •Cart velocity
+
 •Pole angle
+
 •Pole angular velocity
 
 ## Action Space
@@ -76,12 +88,14 @@ The environment returns:
 • Action 1 → Move Right
 
 ## Reward Function
-•+1 reward for each successful simulation step
++1 reward for each successful simulation step
 
 ## Episode Termination
 The episode ends when:
 •Cart position exceeds ±2.4
+
 •Pole angle exceeds ±0.21 radians
+
 •Maximum episode length reaches 500 steps
 
 ## PPO agent successfully trained
@@ -104,10 +118,15 @@ A PPO agent was successfully trained using Stable-Baselines3 in the CartPole env
 Implemented features:
 
 •Loading cartpole.urdf
+
 •Reading joint information using getJointState()
+
 •Advancing physics using stepSimulation()
+
 •Applying left and right movement control
+
 •Random-action demonstrations
+
 •Environment testing
 
 ## PyGame Visualization
@@ -115,9 +134,12 @@ Implemented features:
 The CartPole simulation was visualized using PyGame.
 Features:
 •Real-time cart and pole rendering
+
 •Keyboard control
+
 Left Arrow = Move Left
 Right Arrow = Move Right
+
 •Reset functionality
 
 ## PPO Training
@@ -126,8 +148,11 @@ A PPO agent was trained using Stable-Baselines3.
 
 Training configuration:
 •Environment: CartPole-v1
+
 •Policy: MlpPolicy
+
 •Algorithm: PPO
+
 •Training Steps: 10,000
 
 Training completed successfully and produced learning statistics throughout the training process.
