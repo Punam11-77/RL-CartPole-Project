@@ -308,8 +308,6 @@ Successfully completed the CartPole reinforcement learning pipeline, including s
 
 •Validated reward calculation and episode termination conditions.
 
-•Performed additional random-action testing in the custom environment.
-
 •Reviewed PPO training outputs and project workflow.
 
 •Organized project files and cleaned the project structure.
@@ -317,8 +315,6 @@ Successfully completed the CartPole reinforcement learning pipeline, including s
 •Deliverables
 
 •Verified custom CartPole environment
-
-•Tested random-action demonstration
 
 •Cleaned and organized project files
 
