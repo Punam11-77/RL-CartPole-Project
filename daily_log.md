@@ -107,40 +107,39 @@ Confirmed that the PyBullet physics engine can be initialized successfully.
 
 
 ## Day 8 (6 h)
-Progress
-Installed PyBullet and Pygame
-Loaded cartpole.urdf using PyBullet DIRECT mode
-Retrieved joint states with getJointState()
-Advanced physics using stepSimulation()
-Applied cart movement using velocity control
-Created Pygame visualization
-Implemented keyboard control (left/right)
-Added scene reset functionality
-Tested random-action demonstration
+•Progress
+•Installed PyBullet and Pygame
+•Loaded cartpole.urdf using PyBullet DIRECT mode
+•Retrieved joint states with getJointState()
+•Advanced physics using stepSimulation()
+•Applied cart movement using velocity control
+•Created Pygame visualization
+•Implemented keyboard control (left/right)
+•Added scene reset functionality
+•Tested random-action demonstration
 
 ### Status: Completed
 
 <img width="1111" height="872" alt="image" src="https://github.com/user-attachments/assets/360727d4-a546-4227-83b0-50588f9c09a1" />
 
  ## Define RL Environment 
-
- Created a custom CartPole environment using PyBullet.
-Implemented Gymnasium-style reset() and step() functions.
-Defined observation space:
-Cart Position
-Cart Velocity
-Pole Angle
-Pole Angular Velocity
-Defined discrete action space:
-Action 0 = Move Left
-Action 1 = Move Right
-Implemented reward function (+1 reward per surviving step).
-Added termination conditions:
-Cart position exceeds ±2.4
-Pole angle exceeds ±0.21 radians
-Episode length reaches 500 steps
-Tested environment using random actions.
-Verified observation generation, action handling, reward calculation, and reset functionality.
+•Created a custom CartPole environment using PyBullet.
+•Implemented Gymnasium-style reset() and step() functions.
+•Defined observation space:
+•Cart Position
+•Cart Velocity
+•Pole Angle
+•Pole Angular Velocity
+•Defined discrete action space:
+•Action 0 = Move Left
+•Action 1 = Move Right
+•Implemented reward function (+1 reward per surviving step).
+•Added termination conditions:
+•Cart position exceeds ±2.4
+•Pole angle exceeds ±0.21 radians
+•Episode length reaches 500 steps
+•Tested environment using random actions.
+•Verified observation generation, action handling, reward calculation, and reset functionality.
 
 ## Deliverable
 A tested custom CartPole environment with clearly defined observation space, action space, reward function, reset logic, and episode termination logic.
@@ -169,12 +168,12 @@ Successfully trained a PPO agent capable of interacting with the CartPole enviro
 
 # Evaluation and Demonstration
 ## Tasks Completed
-Loaded the trained PPO model.
-Evaluated agent performance in the CartPole environment.
-Demonstrated the trained policy using Pygame visualization.
-Compared PPO performance with random actions.
-Collected evaluation observations.
-Finalized project documentation and deliverables.
+•Loaded the trained PPO model.
+•Evaluated agent performance in the CartPole environment.
+•Demonstrated the trained policy using Pygame visualization.
+•Compared PPO performance with random actions.
+•Collected evaluation observations.
+•Finalized project documentation and deliverables.
 
 ## Deliverables
 Evaluation script
@@ -191,19 +190,52 @@ Final documentation
 ## Day 10 (5 h)
 
 ## Tasks Completed
-Verified custom PyBullet CartPole environment.
-Verified state extraction using getJointState().
-Verified simulation updates using stepSimulation().
-Tested random-action controller.
-Implemented PyGame visualization.
-Trained PPO agent using Stable-Baselines3.
-Saved PPO model.
-Performed additional PPO training verification using quick_test.py.
+•Verified custom PyBullet CartPole environment.
+•Verified state extraction using getJointState().
+•Verified simulation updates using stepSimulation().
+•Tested random-action controller.
+•Implemented PyGame visualization.
+•Trained PPO agent using Stable-Baselines3.
+•Saved PPO model.
+•Performed additional PPO training verification using quick_test.py.
 ## Outcome
 Successfully completed the CartPole reinforcement learning pipeline, including simulation, visualization, and PPO training. The environment and training workflow are functioning correctly.
 
 
 ## Day 11 ( 5 h)
+
+## Tasks Completed
+•Reviewed and tested all project scripts to ensure they run correctly.
+•Verified CartPole environment reset and step functions.
+•Tested observation generation and action handling.
+•Validated reward calculation and episode termination conditions.
+•Performed additional random-action testing in the custom environment.
+•Reviewed PPO training outputs and project workflow.
+•Organized project files and cleaned the project structure.
+•Deliverables
+•Verified custom CartPole environment
+•Tested random-action demonstration
+•Cleaned and organized project files
+•Updated project notes
+## Outcome
+Successfully validated the functionality of the custom CartPole environment and confirmed that the simulation, control logic, and PPO training workflow operate as expected.
+
+
+## Day 12 ( 2 h)
+## Tasks Completed
+•Updated daily project logs.
+•Reviewed and refined project documentation.
+•Added explanations for environment design and PPO implementation.
+•Prepared project demonstration materials and screenshots.
+•Verified that all required deliverables were included in the repository.
+•Deliverables
+•Updated daily_log.md
+•Improved project documentation
+•Project screenshots
+•Finalized repository structure
+## Outcome
+Prepared the project for submission by completing documentation, verifying deliverables, and organizing the repository for presentation and review.
+
 
 
 
