@@ -72,6 +72,7 @@ The environment returns:
 
 ## Action Space
 • Action 0 → Move Left
+
 • Action 1 → Move Right
 
 ## Reward Function
