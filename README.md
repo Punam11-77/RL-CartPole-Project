@@ -3,11 +3,15 @@
 ## Project overview
 This project explores Reinforcement Learning (RL) using the CartPole balancing tasks. The main goal is to understand RL concepts and train an agent using PPO (Proximal Policy Optimization) algorithm.
 
-## Progress Completed
-### Day 1- Reinforcement Learning Fundamentals
-• Studied RL loop
-• Learned concepts of agents, environment, state, action and reward
-• Reviewed cartpole as a RL example
+## Project Objectives
+•Learn the fundamentals of Reinforcement Learning.
+•Study and compare common RL algorithms.
+•Understand PPO and policy networks.
+•Create a custom CartPole environment using PyBullet.
+•Implement observation, action, reward and termination logic.
+•Visualize the environment using PyGame.
+•Train a PPO agent using Stable-Baselines3.
+•Document the development process and results.
 
 ### RL Loop
 Reinforcement Learning (RL) is a type of machine learning where an agent learns by interacting with an environment. The agent observes the current situation, chooses an action, and receives a reward based on that action. The reward helps the agent understand whether its decision was good or bad. By repeating this process many times, the agent gradually learns how to achieve the best outcome.
@@ -16,12 +20,6 @@ The RL loop consists of four main components: the agent, environment, action, an
 
 A simple example is the CartPole balancing task. In this task, the agent controls a cart that can move left or right. The goal is to keep a pole balanced on top of the cart. If the pole remains upright, the agent receives a positive reward. If the pole falls, the episode ends. Through trial and error, the agent learns which actions help keep the pole balanced for the longest time
 ...
-
-### Day 2- RL Algorithm
-• Studied Q-learning, Deep Q-Networks (DQN)
-• Studied Proximal policy optimization (PPO)
-• Value based vs policy based algorithm
-• Learned the role of policy networks
 
 ### RL Algorithm
 Several reinforcement learning algorithms can be used to train an agent to make decisions. One of the simplest methods is Q-Learning, which stores expected rewards in a Q-table. The agent chooses actions based on these values and gradually learns the best action for each state. While Q-Learning works well for small problems, it becomes difficult to use when the number of possible states grows large.
@@ -33,35 +31,58 @@ Proximal Policy Optimization (PPO) is a policy-based reinforcement learning algo
 PPO is commonly used for tasks such as robot control and balancing problems because of its stability and reliability. For the CartPole project, PPO is an appropriate choice because it can effectively learn how to keep the pole balanced through repeated interactions with the environment.
 ...
 
-### Day 3- PPO and Policy networks
-• Investigated PPO in more detail
-• Studied policy networks and action selected
-• Summary of RL concepts and algorithm comparison deliverable
-
-### Day 4- Environment Setup
-• Installed python 3.12
-• Created virtual environment
-• Installed Gymanasium
-• Installed Stable-Baselines3
-• Installed NumPy, Matplotlib, and Pygame
-• Tested CartPole environment setup
+### Technologies Used
+•Python 3.12
+•Gymnasium
+•Stable-Baselines3
+•PyBullet
+•PyGame
+•NumPy
+•Matplotlib
 
 ## Structure
 
 RL_CartPole_Project/
 │
-├── README.md          <- Main project documentation
 ├── docs/
-│   ├── daily_log.md   <- Day-by-day progress
-│   └── notes.md       <- Theory notes
+│   └── daily_log.md
 │
-├── src/
-│   ├── test_cartpole.py
-│   └── (future code files)
+├── load_cartpole.py
+├── cartpole_step.py
+├── custom_cartpole_env.py
+├── random_cartpole.py
+├── cartpole_visual.py
+├── train_ppo.py
+├── test_ppo.py
+├── evaluate_ppo.py
+├── test_pybullet.py
 │
-└── screenshots/
+└── README.md
 
 ...
+
+## Custom CartPole Environment
+It includes a custom cartpole implementation using PyBullet.
+
+## Observation Space
+The environment returns:
+•Cart position
+•Cart velocity
+•Pole angle
+•Pole angular velocity
+
+## Action Space
+•Action 0 → Move Left
+•Action 1 → Move Right
+
+## Reward Function
+•+1 reward for each successful simulation step
+
+## Episode Termination
+The episode ends when:
+•Cart position exceeds ±2.4
+•Pole angle exceeds ±0.21 radians
+•Maximum episode length reaches 500 steps
 
 ## PPO agent successfully trained
 
@@ -77,3 +98,62 @@ A PPO agent was successfully trained using Stable-Baselines3 in the CartPole env
 
 ## PyGame complete 2D
 <img width="1152" height="851" alt="image" src="https://github.com/user-attachments/assets/73e8b104-a072-413e-ac30-60b19c102614" />
+
+
+## PyBullet Implementation
+Implemented features:
+
+•Loading cartpole.urdf
+•Reading joint information using getJointState()
+•Advancing physics using stepSimulation()
+•Applying left and right movement control
+•Random-action demonstrations
+•Environment testing
+
+## PyGame Visualization
+
+The CartPole simulation was visualized using PyGame.
+Features:
+•Real-time cart and pole rendering
+•Keyboard control
+Left Arrow = Move Left
+Right Arrow = Move Right
+•Reset functionality
+
+## PPO Training
+
+A PPO agent was trained using Stable-Baselines3.
+
+Training configuration:
+•Environment: CartPole-v1
+•Policy: MlpPolicy
+•Algorithm: PPO
+•Training Steps: 10,000
+
+Training completed successfully and produced learning statistics throughout the training process.
+
+## Results
+Completed Functionality
+
+✅ CartPole environment setup
+
+✅ PyBullet simulation
+
+✅ Joint-state access using getJointState()
+
+✅ Physics simulation using stepSimulation()
+
+✅ Random-action controller
+
+✅ Custom CartPole environment
+
+✅ PyGame visualization
+
+✅ PPO training using Stable-Baselines3
+
+✅ Project documentation
+
+
+## Conclusion
+
+This project provided practical experience with Reinforcement Learning, PPO, PyBullet, and Gymnasium. A complete CartPole environment was developed, tested, visualized, and used for PPO training. The project demonstrates the full workflow from theoretical study and environment creation to simulation and reinforcement learning experimentation.
