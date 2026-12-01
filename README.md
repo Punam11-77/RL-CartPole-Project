@@ -34,11 +34,17 @@ PPO is commonly used for tasks such as robot control and balancing problems beca
 ### Technologies Used
 
 •Python 3.12
+
 •Gymnasium
+
 •Stable-Baselines3
+
 •PyBullet
+
 •PyGame
+
 •NumPy
+
 •Matplotlib
 
 ## Structure
@@ -74,6 +80,7 @@ It includes a custom cartpole implementation using PyBullet.
 
 ## Observation Space
 The environment returns:
+
 •Cart position
 
 •Cart velocity
@@ -91,7 +98,9 @@ The environment returns:
 +1 reward for each successful simulation step
 
 ## Episode Termination
+
 The episode ends when:
+
 •Cart position exceeds ±2.4
 
 •Pole angle exceeds ±0.21 radians
@@ -132,7 +141,9 @@ Implemented features:
 ## PyGame Visualization
 
 The CartPole simulation was visualized using PyGame.
+
 Features:
+
 •Real-time cart and pole rendering
 
 •Keyboard control
@@ -147,6 +158,7 @@ Right Arrow = Move Right
 A PPO agent was trained using Stable-Baselines3.
 
 Training configuration:
+
 •Environment: CartPole-v1
 
 •Policy: MlpPolicy
