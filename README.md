@@ -51,33 +51,37 @@ PPO is commonly used for tasks such as robot control and balancing problems beca
 
 RL_CartPole_Project/
 │
+
 ├── simulation/
 
-  ├── load_cartpole.py
+│  ├── load_cartpole.py
 
-  ├── cartpole_step.py
+│  ├── cartpole_step.py
 
-  └──
+│ └──
   
 custom_cartpole_env.py
 │
+
 ├── training/
 
-   ├── train_ppo.py
+│  ├── train_ppo.py
 
-   └── test_ppo.py
+│  └── test_ppo.py
 │
+
 ├── visualization/
 
-   └── cartpole_visual.py
+│   └── cartpole_visual.py
    
 │
 ├── docs/
 
-   ├── daily_log.md
+│  ├── daily_log.md
 
-   └── report.pdf
+│  └── report.pdf
 │
+
 ├── screenshots/
 │
 
