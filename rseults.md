@@ -1,15 +1,17 @@
 ## PPO Training Result
-Training was successfully completed using Stable-Baselines3 PPO on CartPole-v1.
+The PPO (Proximal Policy Optimization) agent was successfully trained using Stable-Baselines3 on the CartPole-v1 environment.
 
 ## Observed training statistics:
 
-PPO algorithm
-MlpPolicy
-CartPole-v1 environment
-10,000 timesteps
-Sample training output:
+Algorithm: PPO
+Policy: MlpPolicy
+Environment: CartPole-v1
+Training Steps: 10,000
 
-ep_len_mean: 21.9 ep_rew_mean: 21.9
+## Sample training output:
+
+ep_len_mean: 21.9
+ep_rew_mean: 21.9
 
 ### Training completed successfully and the model was saved.
 
