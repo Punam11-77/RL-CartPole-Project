@@ -4,13 +4,17 @@ The PPO (Proximal Policy Optimization) agent was successfully trained using Stab
 ## Observed training statistics:
 
 Algorithm: PPO
+
 Policy: MlpPolicy
+
 Environment: CartPole-v1
+
 Training Steps: 10,000
 
 ## Sample training output:
 
 ep_len_mean: 21.9
+
 ep_rew_mean: 21.9
 
 ### Training completed successfully and the model was saved.
